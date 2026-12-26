@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>ED AI — Privacy Policy</title>
+    <style>
+    * {
+        box-sizing:border-box
+    }
+
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top:100px
+    }
+
+    body {
+        margin: 0;
+        font: 16px/1.75 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        color: #16181d;
+        background: radial-gradient(ellipse at 10% 0%, #e4efff, transparent 45%), radial-gradient(ellipse at 100% 25%, #eae5ff, transparent 45%), #f8fafc;
+        background-attachment:fixed
+    }
+
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        background: #ffffffc9;
+        backdrop-filter: blur(24px);
+        border-bottom: 1px solid #fff;
+        box-shadow:0 4px 24px #20305009
+    }
+
+    nav {
+        max-width: 1000px;
+        margin: auto;
+        padding: 14px 22px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap:12px
+    }
+
+    .brand {
+        font-weight: 750;
+        letter-spacing: -.04em;
+        font-size:23px
+    }
+
+    .mark {
+        display: inline-grid;
+        place-items: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 14px;
+        background: linear-gradient(145deg, #fff, #dce8fa);
+        box-shadow: inset 0 1px 2px white, 0 4px 12px #20305020;
+        margin-right:10px
+    }
+
+    button {
+        font: inherit;
+        font-size: 14px;
+        border: 1px solid #dce2eb;
+        border-radius: 24px;
+        background: #ffffffa8;
+        padding: 8px 13px;
+        cursor: pointer;
+        color:#16181d
+    }
+
+    button[aria-pressed=true] {
+        background: #202c40;
+        color:white
+    }
+
+    main {
+        max-width: 960px;
+        margin: auto;
+        padding:48px 22px
+    }
+
+    .hero {
+        text-align: center;
+        padding:40px 0 32px
+    }
+
+    .eyebrow {
+        font-size: 12px;
+        letter-spacing: .18em;
+        text-transform: uppercase;
+        color: #46566e;
+        font-weight:700
+    }
+
+    h1 {
+        font-size: clamp(40px, 7vw, 72px);
+        line-height: 1.06;
+        letter-spacing: -.055em;
+        margin:18px 0
+    }
+
+    h2 {
+        font-size: 23px;
+        line-height: 1.3;
+        letter-spacing: -.025em;
+        margin:0 0 12px
+    }
+
+    p {
+        margin:0 0 12px
+    }
+
+    p:last-child {
+        margin-bottom:0
+    }
+
+    .sub {
+        max-width: 650px;
+        margin: 0 auto;
+        color:#49566a
+    }
+
+    .glass {
+        background: linear-gradient(135deg, #fffffff0, #ffffffa0);
+        border: 1px solid white;
+        border-radius: 26px;
+        box-shadow: 0 12px 40px #2536540b, inset 0 1px 1px white;
+        padding: 26px;
+        margin: 16px 0;
+        backdrop-filter: blur(18px);
+        animation:appear .55s ease both
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap:12px
+    }
+
+    .grid .glass {
+        margin: 0;
+        padding:20px
+    }
+
+    .grid strong {
+        display: block;
+        font-size:18px
+    }
+
+    .grid span {
+        font-size: 14px;
+        color:#49566a
+    }
+
+    .toc {
+        display: flex;
+        flex-wrap: wrap;
+        gap:8px 18px
+    }
+
+    a {
+        color: #244d91;
+        text-underline-offset:3px
+    }
+
+    .num {
+        font-size: 12px;
+        color: #53647d;
+        letter-spacing: .12em;
+        font-weight: 700;
+        display: block;
+        margin-bottom:8px
+    }
+
+    footer {
+        text-align: center;
+        color: #53647d;
+        font-size: 13px;
+        padding:24px
+    }
+
+    [hidden] {
+        display:none !important
+    }
+
+    button:focus-visible, a:focus-visible {
+        outline: 3px solid #5278b5;
+        outline-offset:4px
+    }
+
+    @keyframes appear {
+        from {
+            opacity: 0;
+            transform:translateY(8px)
+        }
+
+        to {
+            opacity: 1;
+            transform:none
+        }
+    }
+
+    @media (max-width: 600px) {
+        .grid {
+            grid-template-columns:1fr
+        }
+
+        main {
+            padding:24px 16px
+        }
+
+        .glass {
+            padding:20px
+        }
+
+        .hero {
+            padding:28px 0
+        }
+
+        .brand {
+            font-size:19px
+        }
+
+        nav {
+            padding:12px
+        }
+
+        .mark {
+            width: 32px;
+            height:32px
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        * {
+            animation: none !important;
+            scroll-behavior:auto !important
+        }
+    }
+
+    @media print {
+        header, .toc {
+            display:none
+        }
+
+        .glass {
+            box-shadow: none;
+            border: 1px solid #ddd;
+            break-inside:avoid
+        }
+
+        body {
+            background: white
+        }
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="brand">
+                <span class="mark" aria-hidden="true">✦</span>
+                ED AI
+            </div>
+            <div aria-label="Language / Język">
+                <button id="en" aria-pressed="true">🇺🇸 EN</button>
+                <button id="pl" aria-pressed="false">🇵🇱 PL</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <article id="policy-en">
+            <div class="hero">
+                <div class="eyebrow">ED AI · Version 1.0</div>
+                <h1>Privacy Policy</h1>
+                <p class="sub">Private AI. Family access. Transparent data practices.</p>
+                <p class="sub">Effective date: December 26, 2026</p>
+            </div>
+            <div class="grid">
+                <div class="glass">
+                    <strong>Family only</strong>
+                    <span>Authorized accounts</span>
+                </div>
+                <div class="glass">
+                    <strong>Local AI</strong>
+                    <span>Personal MacBook</span>
+                </div>
+                <div class="glass">
+                    <strong>Your information</strong>
+                    <span>Privacy and control</span>
+                </div>
+            </div>
+            <div class="glass">
+                <h2>Contents</h2>
+                <div class="toc">
+                    <a href="#en-1">Purpose and scope</a>
+                    <a href="#en-2">Information processed</a>
+                    <a href="#en-3">How information is used</a>
+                    <a href="#en-4">Local AI and remote access</a>
+                    <a href="#en-5">Internet searches and third parties</a>
+                    <a href="#en-6">Photos, camera and media</a>
+                    <a href="#en-7">Security and access</a>
+                    <a href="#en-8">Retention and deletion</a>
+                    <a href="#en-9">Children and family use</a>
+                    <a href="#en-10">Your rights and contact</a>
+                </div>
+            </div>
+            <section class="glass" id="en-1">
+                <span class="num">01</span>
+                <h2>Purpose and scope</h2>
+                <p>ED AI is a private, non-commercial AI application intended for authorized family members, not general public distribution. Temporary access may be provided to Apple App Review personnel. Accounts are managed by the administrator.</p>
+            </section>
+            <section class="glass" id="en-2">
+                <span class="num">02</span>
+                <h2>Information processed</h2>
+                <p>The service may process usernames, authentication information, conversations, prompts, AI responses, uploaded photos and videos, preferences, and personal memory or corrections when those features are enabled. Operational records may include login times, activity, message counts, token usage, network traffic volumes, storage usage and technical error information.</p>
+            </section>
+            <section class="glass" id="en-3">
+                <span class="num">03</span>
+                <h2>How information is used</h2>
+                <p>Information is used to authenticate users, generate AI responses, maintain conversations and preferences, operate the service, troubleshoot problems, protect accounts and monitor resource usage. Administrative statistics are intended to measure usage, not to display private conversation contents.</p>
+            </section>
+            <section class="glass" id="en-4">
+                <span class="num">04</span>
+                <h2>Local AI and remote access</h2>
+                <p>AI inference is intended to run on the administrator’s MacBook using a locally hosted Qwen model. Remote requests travel over the internet through Cloudflare Tunnel to the application backend. Cloudflare may process connection and request information to deliver and protect the service. Local AI processing does not mean all information remains on the user’s iPhone.</p>
+            </section>
+            <section class="glass" id="en-5">
+                <span class="num">05</span>
+                <h2>Internet searches and third parties</h2>
+                <p>When internet search or external retrieval is used, relevant search terms or request information may be sent to external providers. Avoid including confidential information in searches. Provider privacy practices apply to their processing. Cloudflare privacy information is available at cloudflare.com/privacypolicy/. This policy website is hosted by GitHub Pages, whose hosting may process visitor connection information.</p>
+            </section>
+            <section class="glass" id="en-6">
+                <span class="num">06</span>
+                <h2>Photos, camera and media</h2>
+                <p>Camera and photo library access is used to attach media selected by the user. Media submitted to the AI may be transmitted to the backend for analysis and retained with conversations depending on the implemented storage settings. Device permissions can be managed in iOS Settings.</p>
+            </section>
+            <section class="glass" id="en-7">
+                <span class="num">07</span>
+                <h2>Security and access</h2>
+                <p>Access is restricted to authorized accounts. Users should protect their credentials and avoid reusing passwords. The administrator operates the backend and may have technical access to stored information when necessary for maintenance or security. No system can guarantee absolute security.</p>
+            </section>
+            <section class="glass" id="en-8">
+                <span class="num">08</span>
+                <h2>Retention and deletion</h2>
+                <p>The retention policy is as follows:</p>
+                <ul>
+                    <li>Account information: until account deletion.</li>
+                    <li>Conversations, personal AI memory, user corrections and saved photos and videos: until deleted by the user or the account is deleted.</li>
+                    <li>Temporary media processing files: up to 24 hours.</li>
+                    <li>Administrative usage statistics: up to 90 days.</li>
+                    <li>Security and authentication logs: up to 30 days.</li>
+                    <li>Residual copies of deleted personal data in backups: up to 30 days.</li>
+                </ul>
+                <p>Users may permanently delete their account through Settings → Account → Delete Account or request deletion by contacting the administrator. The administrator may also delete accounts through Admin Settings. Account deletion removes associated personal data from active systems, including credentials, conversations, memories, corrections, saved media and identifiable usage statistics, and revokes active sessions. Residual backup copies expire within 30 days. Limited information may be retained where legally required.</p>
+            </section>
+            <section class="glass" id="en-9">
+                <span class="num">09</span>
+                <h2>Children and family use</h2>
+                <p>ED AI is intended for authorized family members aged 13 and older. Users under 18 must have permission from a parent or legal guardian. The application is not directed toward children under 13 and does not knowingly collect their personal information. If such information is discovered, the administrator will take appropriate steps to delete it.</p>
+            </section>
+            <section class="glass" id="en-10">
+                <span class="num">10</span>
+                <h2>Your rights and contact</h2>
+                <p>
+                    Depending on applicable law, users may have rights to access, correct, delete or restrict processing of personal information and withdraw consent where processing relies on consent. Privacy contact and service operator: Damian K., 
+                    <a href="mailto:damiankr1106@gmail.com">damiankr1106@gmail.com</a>
+                    . Material policy changes will be communicated to authorized users.
+                </p>
+            </section>
+        </article>
+        <article id="policy-pl" hidden>
+            <div class="hero">
+                <div class="eyebrow">ED AI · Version 1.0</div>
+                <h1>Polityka prywatności</h1>
+                <p class="sub">Prywatna AI. Dostęp dla rodziny. Przejrzyste zasady przetwarzania danych.</p>
+                <p class="sub">Data wejścia w życie: 26 grudnia 2026 r.</p>
+            </div>
+            <div class="grid">
+                <div class="glass">
+                    <strong>Tylko rodzina</strong>
+                    <span>Upoważnione konta</span>
+                </div>
+                <div class="glass">
+                    <strong>Lokalna AI</strong>
+                    <span>Prywatny MacBook</span>
+                </div>
+                <div class="glass">
+                    <strong>Twoje dane</strong>
+                    <span>Prywatność i kontrola</span>
+                </div>
+            </div>
+            <div class="glass">
+                <h2>Spis treści</h2>
+                <div class="toc">
+                    <a href="#pl-1">Cel i zakres</a>
+                    <a href="#pl-2">Przetwarzane informacje</a>
+                    <a href="#pl-3">Wykorzystanie informacji</a>
+                    <a href="#pl-4">Lokalna AI i dostęp zdalny</a>
+                    <a href="#pl-5">Wyszukiwanie w internecie i podmioty trzecie</a>
+                    <a href="#pl-6">Zdjęcia, aparat i multimedia</a>
+                    <a href="#pl-7">Bezpieczeństwo i dostęp</a>
+                    <a href="#pl-8">Przechowywanie i usuwanie</a>
+                    <a href="#pl-9">Dzieci i korzystanie w rodzinie</a>
+                    <a href="#pl-10">Twoje prawa i kontakt</a>
+                </div>
+            </div>
+            <section class="glass" id="pl-1">
+                <span class="num">01</span>
+                <h2>Cel i zakres</h2>
+                <p>ED AI to prywatna, niekomercyjna aplikacja AI przeznaczona dla upoważnionych członków rodziny, a nie do powszechnej dystrybucji. Tymczasowy dostęp może zostać udzielony pracownikom Apple w celu weryfikacji aplikacji. Kontami zarządza administrator.</p>
+            </section>
+            <section class="glass" id="pl-2">
+                <span class="num">02</span>
+                <h2>Przetwarzane informacje</h2>
+                <p>Usługa może przetwarzać nazwy użytkowników, dane uwierzytelniające, rozmowy, polecenia, odpowiedzi AI, przesłane zdjęcia i filmy, preferencje oraz pamięć osobistą lub korekty, jeśli te funkcje są włączone. Dane operacyjne mogą obejmować czas logowania, aktywność, liczbę wiadomości, zużycie tokenów, wielkość ruchu sieciowego, wykorzystanie pamięci i informacje o błędach technicznych.</p>
+            </section>
+            <section class="glass" id="pl-3">
+                <span class="num">03</span>
+                <h2>Wykorzystanie informacji</h2>
+                <p>Informacje służą do uwierzytelniania użytkowników, generowania odpowiedzi AI, zachowywania rozmów i preferencji, obsługi usługi, rozwiązywania problemów, ochrony kont i monitorowania wykorzystania zasobów. Statystyki administracyjne mają służyć pomiarowi użycia, a nie wyświetlaniu treści prywatnych rozmów.</p>
+            </section>
+            <section class="glass" id="pl-4">
+                <span class="num">04</span>
+                <h2>Lokalna AI i dostęp zdalny</h2>
+                <p>Wnioskowanie AI odbywa się na komputerze MacBook administratora przy użyciu lokalnie uruchomionego modelu Qwen. Żądania zdalne są przesyłane przez internet za pośrednictwem Cloudflare Tunnel do serwera aplikacji. Cloudflare może przetwarzać informacje o połączeniach i żądaniach w celu świadczenia i ochrony usługi. Lokalne przetwarzanie AI nie oznacza, że wszystkie informacje pozostają na iPhonie użytkownika.</p>
+            </section>
+            <section class="glass" id="pl-5">
+                <span class="num">05</span>
+                <h2>Wyszukiwanie w internecie i podmioty trzecie</h2>
+                <p>Podczas wyszukiwania w internecie lub pobierania danych zewnętrznych odpowiednie zapytania lub informacje mogą być przekazywane dostawcom zewnętrznym. Nie należy umieszczać poufnych informacji w zapytaniach. Do przetwarzania przez dostawców mają zastosowanie ich zasady prywatności. Informacje Cloudflare są dostępne na cloudflare.com/privacypolicy/. Niniejsza strona jest hostowana przez GitHub Pages, który może przetwarzać informacje o połączeniach odwiedzających.</p>
+            </section>
+            <section class="glass" id="pl-6">
+                <span class="num">06</span>
+                <h2>Zdjęcia, aparat i multimedia</h2>
+                <p>Dostęp do aparatu i biblioteki zdjęć służy do dołączania multimediów wybranych przez użytkownika. Multimedia przesłane do AI mogą być przekazywane do serwera w celu analizy i przechowywane wraz z rozmowami zależnie od wdrożonych ustawień przechowywania. Uprawnieniami można zarządzać w ustawieniach iOS.</p>
+            </section>
+            <section class="glass" id="pl-7">
+                <span class="num">07</span>
+                <h2>Bezpieczeństwo i dostęp</h2>
+                <p>Dostęp jest ograniczony do upoważnionych kont. Użytkownicy powinni chronić dane logowania i unikać ponownego używania haseł. Administrator obsługuje serwer i może mieć techniczny dostęp do zapisanych informacji, gdy jest to konieczne do konserwacji lub zapewnienia bezpieczeństwa. Żaden system nie gwarantuje całkowitego bezpieczeństwa.</p>
+            </section>
+            <section class="glass" id="pl-8">
+                <span class="num">08</span>
+                <h2>Przechowywanie i usuwanie</h2>
+                <p>Obowiązują następujące okresy przechowywania:</p>
+                <ul>
+                    <li>Dane konta: do momentu usunięcia konta.</li>
+                    <li>Rozmowy, osobista pamięć AI, korekty użytkownika oraz zapisane zdjęcia i filmy: do ich usunięcia przez użytkownika lub usunięcia konta.</li>
+                    <li>Tymczasowe pliki przetwarzania multimediów: do 24 godzin.</li>
+                    <li>Statystyki administracyjne: do 90 dni.</li>
+                    <li>Logi bezpieczeństwa i uwierzytelniania: do 30 dni.</li>
+                    <li>Pozostałe kopie usuniętych danych osobowych w kopiach zapasowych: do 30 dni.</li>
+                </ul>
+                <p>Użytkownicy mogą trwale usunąć konto w aplikacji, wybierając Ustawienia → Konto → Usuń konto, lub zwrócić się do administratora. Administrator może również usuwać konta w ustawieniach administracyjnych. Usunięcie konta powoduje usunięcie powiązanych danych osobowych z aktywnych systemów, w tym danych uwierzytelniających, rozmów, pamięci, korekt, zapisanych multimediów i statystyk umożliwiających identyfikację użytkownika, oraz unieważnienie aktywnych sesji. Pozostałe kopie zapasowe wygasają w ciągu 30 dni. Ograniczony zakres informacji może być przechowywany, jeśli wymagają tego przepisy prawa.</p>
+            </section>
+            <section class="glass" id="pl-9">
+                <span class="num">09</span>
+                <h2>Dzieci i korzystanie w rodzinie</h2>
+                <p>ED AI jest przeznaczona dla upoważnionych członków rodziny w wieku co najmniej 13 lat. Osoby poniżej 18. roku życia muszą mieć zgodę rodzica lub opiekuna prawnego. Aplikacja nie jest skierowana do dzieci poniżej 13. roku życia i nie gromadzi świadomie ich danych osobowych. W przypadku wykrycia takich danych administrator podejmie odpowiednie kroki w celu ich usunięcia.</p>
+            </section>
+            <section class="glass" id="pl-10">
+                <span class="num">10</span>
+                <h2>Twoje prawa i kontakt</h2>
+                <p>
+                    W zależności od obowiązujących przepisów użytkownicy mogą mieć prawo dostępu do danych, ich poprawienia, usunięcia lub ograniczenia przetwarzania oraz wycofania zgody, gdy przetwarzanie opiera się na zgodzie. Kontakt w sprawach prywatności i operator usługi: Damian K., 
+                    <a href="mailto:damiankr1106@gmail.com">damiankr1106@gmail.com</a>
+                    . Istotne zmiany zasad zostaną przekazane upoważnionym użytkownikom.
+                </p>
+            </section>
+        </article>
+    </main>
+    <footer>ED AI · 1.0</footer>
+    <script>
+    function setLanguage(l) {
+        document.documentElement.lang = l;
+        document.title = l === 'pl' ? 'ED AI — Polityka prywatności' : 'ED AI — Privacy Policy';
+        for (const k of ['en', 'pl']) {
+            document.getElementById('policy-' + k).hidden = k !== l;
+            document.getElementById(k).setAttribute('aria-pressed', String(k === l))
+        }
+        try {
+            localStorage.setItem('ed-ai-language', l)
+        } catch (e) {}
+    }
+    for (const k of ['en', 'pl'])
+        document.getElementById(k).addEventListener('click', () => setLanguage(k));
+    let l = 'en';
+    try {
+        l = localStorage.getItem('ed-ai-language') === 'pl' ? 'pl' : 'en'
+    } catch (e) {}
+    if (location.hash.startsWith('#pl-'))
+        l = 'pl';
+    if (location.hash.startsWith('#en-'))
+        l = 'en';
+    setLanguage(l);
+    </script>
+</body>
+</html>
